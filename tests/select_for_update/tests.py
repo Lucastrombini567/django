@@ -381,7 +381,7 @@ class SelectForUpdateTests(TransactionTestCase):
 
     @skipIfDBFeature("has_select_for_no_key_update")
     @skipUnlessDBFeature("has_select_for_update")
-    def test_unsuported_no_key_raises_error(self):
+    def test_unsupported_no_key_raises_error(self):
         """
         NotSupportedError is raised if a SELECT...FOR NO KEY UPDATE... is run
         on a database backend that supports FOR UPDATE but not NO KEY.
